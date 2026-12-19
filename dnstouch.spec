@@ -1,7 +1,7 @@
 Summary:	Incrementally updates bind v8+ zone file serial numbers
 Name:		dnstouch
 Version:	0.4
-Release:	17
+Release:	18
 License:	GPL
 Group:		Networking/Other
 URL:		https://uranus.it.swin.edu.au/~jn/linux/dns.htm
@@ -19,8 +19,8 @@ dnstouch incrementally updates bind v8+ zone file serial numbers.
 %prep
 
 %setup -q -n ndu-%{version}
-%patch0 -p0
-%patch1 -p0 
+%patch 0 -p0
+%patch 1 -p0 
 
 %build
 export CFLAGS="%{optflags}"
